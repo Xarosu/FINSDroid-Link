@@ -21,7 +21,7 @@
     <string name="net_auto">Auto</string>
     <string name="net_ethernet">Ethernet</string>
     <string name="net_wifi">Wi-Fi</string>
-    <string name="network_help">Auto usa el adaptador USB-Ethernet si está conectado y, si no, la red por defecto. Elige Ethernet para forzar el cable aunque haya Wi-Fi.</string>
+    <string name="network_help">Auto usa el adaptador USB-Ethernet si tiene IP y, si no, la red por defecto (normalmente Wi-Fi). Elige Ethernet para forzar el cable aunque haya Wi-Fi. Muchos móviles solo admiten DHCP en Ethernet: mira el README.</string>
     <string name="section_timing">Tiempos</string>
     <string name="hint_timeout">Timeout (ms)</string>
     <string name="hint_poll">Refresco monitor (ms)</string>
@@ -35,6 +35,7 @@
     <string name="route_simulator">simulador</string>
     <string name="plc_mode">Modo: %1$s</string>
     <string name="error_no_ethernet">No hay red Ethernet. Conecta el adaptador USB-Ethernet o elige Auto.</string>
+    <string name="error_ethernet_no_ip">El adaptador Ethernet no tiene IP. Muchos móviles solo admiten DHCP en Ethernet y el PLC no da DHCP. Usa un dispositivo que permita IP fija (p. ej. Samsung, muchas tablets), pon un router pequeño con DHCP en la red del PLC o usa Wi-Fi.</string>
     <string name="error_no_wifi">No hay red Wi-Fi.</string>
     <string name="error_host">Introduce una IPv4 válida</string>
     <string name="error_port">Puerto 1–65535</string>

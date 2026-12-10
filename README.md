@@ -21,9 +21,22 @@ Android demo app that talks to **OMRON PLCs** (CP1, CP2E, CJ, CS series) over **
 ## Requirements
 
 - Android 7.0 (API 24) or newer
-- A PLC with Ethernet and FINS enabled, reachable from the phone:
-  - **Cable**: USB-C/USB-OTG to Ethernet adapter, phone IP in the PLC subnet (e.g. PLC `192.168.250.1`, phone `192.168.250.10`)
-  - **Wi-Fi**: phone and PLC on the same network
+- A PLC with Ethernet and FINS enabled, reachable from the phone or tablet (see [Connecting to the PLC](#connecting-to-the-plc))
+
+## Connecting to the PLC
+
+The device needs an IPv4 address in the PLC subnet (e.g. PLC `192.168.250.1`, device `192.168.250.10`). How to get it depends on the device:
+
+| Option | Works with | Notes |
+|--------|-----------|-------|
+| **Wi-Fi** in the PLC network | Any device | Easiest. The PLC must be on a network with a Wi-Fi access point (or a small router connected to the PLC). Set a static IP on the Wi-Fi network if there is no DHCP. |
+| **USB-Ethernet adapter, static IP** | Devices whose Ethernet settings allow a static IP: Samsung phones and tablets, many tablets | Direct cable to the PLC. On Samsung: turn the Ethernet switch **off**, open *Configure Ethernet device*, set the static IP and save, then turn Ethernet back on. |
+| **USB-Ethernet adapter + router with DHCP** | Any device, including phones without static IP (Pixel, Xiaomi…) | Put a small router or travel router between the device and the PLC, with DHCP serving addresses in the PLC subnet. |
+| USB-Ethernet adapter, direct, no DHCP | ❌ Most phones | Stock Android only supports DHCP on Ethernet. A PLC does not run a DHCP server, so the adapter never gets an IP address. |
+
+In the app, **Auto** uses the Ethernet adapter only when it has an IPv4 address and otherwise falls back to the default network (usually Wi-Fi). Choosing **Ethernet** forces the cable even when Wi-Fi is on, and reports an error if the adapter has no IP address.
+
+An app cannot set the Ethernet IP address itself: Android reserves that to system apps and device-management tools.
 
 ## Using it
 

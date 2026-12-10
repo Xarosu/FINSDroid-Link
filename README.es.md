@@ -21,9 +21,22 @@ App Android de demostración para comunicarse con **PLC OMRON** (series CP1, CP2
 ## Requisitos
 
 - Android 7.0 (API 24) o superior
-- Un PLC con Ethernet y FINS activo, accesible desde el móvil:
-  - **Cable**: adaptador USB-C/OTG a Ethernet y el móvil con IP en la subred del PLC (p. ej. PLC `192.168.250.1`, móvil `192.168.250.10`)
-  - **Wi-Fi**: móvil y PLC en la misma red
+- Un PLC con Ethernet y FINS activo, accesible desde el móvil o la tablet (ver [Conexión con el PLC](#conexión-con-el-plc))
+
+## Conexión con el PLC
+
+El dispositivo necesita una IPv4 en la subred del PLC (p. ej. PLC `192.168.250.1`, dispositivo `192.168.250.10`). Cómo conseguirla depende del dispositivo:
+
+| Opción | Funciona con | Notas |
+|--------|--------------|-------|
+| **Wi-Fi** en la red del PLC | Cualquier dispositivo | La más sencilla. El PLC tiene que estar en una red con punto de acceso Wi-Fi (o un router pequeño conectado al PLC). Si no hay DHCP, pon IP fija en la red Wi-Fi. |
+| **Adaptador USB-Ethernet con IP fija** | Dispositivos cuyos ajustes de Ethernet permiten IP fija: móviles y tablets Samsung, muchas tablets | Cable directo al PLC. En Samsung: **desactiva** el interruptor de Ethernet, entra en *Configurar dispositivo Ethernet*, pon la IP fija y guarda, y vuelve a activar Ethernet. |
+| **Adaptador USB-Ethernet + router con DHCP** | Cualquier dispositivo, también móviles sin IP fija (Pixel, Xiaomi…) | Pon un router pequeño o de viaje entre el dispositivo y el PLC, con DHCP repartiendo direcciones de la subred del PLC. |
+| Adaptador USB-Ethernet directo, sin DHCP | ❌ La mayoría de móviles | Android de serie solo admite DHCP en Ethernet. El PLC no tiene servidor DHCP, así que el adaptador nunca recibe IP. |
+
+En la app, **Auto** usa el adaptador Ethernet solo si tiene IPv4 y, si no, la red por defecto (normalmente Wi-Fi). Con **Ethernet** se fuerza el cable aunque haya Wi-Fi, y si el adaptador no tiene IP la app lo indica con un error.
+
+Una app no puede poner ella misma la IP del Ethernet: Android lo reserva a apps del sistema y herramientas de gestión de dispositivos.
 
 ## Uso
 

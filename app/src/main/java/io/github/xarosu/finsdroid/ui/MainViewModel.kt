@@ -151,6 +151,9 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
             ?: throw FinsException(
                 str(if (s.network == NetworkPreference.ETHERNET) R.string.error_no_ethernet else R.string.error_no_wifi)
             )
+        if (s.network == NetworkPreference.ETHERNET && choice.localIp == null) {
+            throw FinsException(str(R.string.error_ethernet_no_ip))
+        }
         val net = choice.network
         val options = FinsSocketOptions(
             host = s.host.trim(),

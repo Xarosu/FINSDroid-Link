@@ -26,7 +26,7 @@
     <string name="net_auto">Auto</string>
     <string name="net_ethernet">Ethernet</string>
     <string name="net_wifi">Wi-Fi</string>
-    <string name="network_help">Auto uses the USB-Ethernet adapter when it is connected, otherwise the default network. Choose Ethernet to force the cable even if Wi-Fi is on.</string>
+    <string name="network_help">Auto uses the USB-Ethernet adapter when it has an IP address, otherwise the default network (usually Wi-Fi). Choose Ethernet to force the cable even if Wi-Fi is on. Many phones only support DHCP on Ethernet: see the README.</string>
     <string name="section_timing">Timing</string>
     <string name="hint_timeout">Timeout (ms)</string>
     <string name="hint_poll">Monitor refresh (ms)</string>
@@ -40,6 +40,7 @@
     <string name="route_simulator">simulator</string>
     <string name="plc_mode">Mode: %1$s</string>
     <string name="error_no_ethernet">No Ethernet network available. Connect the USB-Ethernet adapter or choose Auto.</string>
+    <string name="error_ethernet_no_ip">The Ethernet adapter has no IP address. Many phones only support DHCP on Ethernet and a PLC does not provide DHCP. Use a device that allows a static IP (e.g. Samsung, many tablets), add a small router with DHCP to the PLC network, or use Wi-Fi.</string>
     <string name="error_no_wifi">No Wi-Fi network available.</string>
     <string name="error_host">Enter a valid IPv4 address</string>
     <string name="error_port">Port 1–65535</string>

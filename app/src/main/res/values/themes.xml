@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FINSDroid" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Widget.FINSDroid.Section" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceTitleSmall</item>
+    </style>
+
+    <style name="Widget.FINSDroid.Mono" parent="">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textIsSelectable">true</item>
+    </style>
+</resources>

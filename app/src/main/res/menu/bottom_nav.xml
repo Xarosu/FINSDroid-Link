@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_connection" android:icon="@drawable/ic_link" android:title="@string/tab_connection" />
+    <item android:id="@+id/nav_read_write" android:icon="@drawable/ic_edit" android:title="@string/tab_read_write" />
+    <item android:id="@+id/nav_monitor" android:icon="@drawable/ic_list" android:title="@string/tab_monitor" />
+    <item android:id="@+id/nav_frames" android:icon="@drawable/ic_code" android:title="@string/tab_frames" />
+</menu>

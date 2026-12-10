@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_connection">Conexión</string>
+    <string name="tab_read_write">Leer/Escribir</string>
+    <string name="tab_monitor">Monitor</string>
+    <string name="tab_frames">Tramas</string>
+
+    <string name="connect">Conectar</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="refresh_info">Info PLC</string>
+    <string name="section_mode">Modo</string>
+    <string name="mode_simulator">Simulador</string>
+    <string name="section_plc">PLC</string>
+    <string name="hint_host">IP del PLC</string>
+    <string name="hint_port">Puerto</string>
+    <string name="hint_plc_node">Nodo PLC (DA1)</string>
+    <string name="hint_client_node">Nodo local (SA1)</string>
+    <string name="node_help_tcp">FINS/TCP: el nodo del PLC llega en el saludo inicial. Deja vacío (o 0) el nodo local para que lo asigne el PLC.</string>
+    <string name="node_help_udp">FINS/UDP: vacío = automático. El nodo del PLC se toma del último número de su IP y el local, del último número de la IP de este dispositivo.</string>
+    <string name="section_network">Red de Android</string>
+    <string name="net_auto">Auto</string>
+    <string name="net_ethernet">Ethernet</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="network_help">Auto usa el adaptador USB-Ethernet si está conectado y, si no, la red por defecto. Elige Ethernet para forzar el cable aunque haya Wi-Fi.</string>
+    <string name="section_timing">Tiempos</string>
+    <string name="hint_timeout">Timeout (ms)</string>
+    <string name="hint_poll">Refresco monitor (ms)</string>
+    <string name="simulator_help">Simulador: un PLC en memoria responde con tramas FINS reales. D0 cuenta segundos y W0.00 cambia cada segundo, así puedes probar la app sin hardware.</string>
+
+    <string name="status_disconnected">Desconectado</string>
+    <string name="status_connecting">Conectando…</string>
+    <string name="status_connected">Conectado</string>
+    <string name="status_failed">Error de conexión</string>
+    <string name="connected_summary">%1$s por %2$s · nodo PLC %3$d · nodo local %4$d</string>
+    <string name="route_simulator">simulador</string>
+    <string name="plc_mode">Modo: %1$s</string>
+    <string name="error_no_ethernet">No hay red Ethernet. Conecta el adaptador USB-Ethernet o elige Auto.</string>
+    <string name="error_no_wifi">No hay red Wi-Fi.</string>
+    <string name="error_host">Introduce una IPv4 válida</string>
+    <string name="error_port">Puerto 1–65535</string>
+
+    <string name="section_read">Leer</string>
+    <string name="section_write">Escribir</string>
+    <string name="hint_address">Dirección</string>
+    <string name="hint_count">Palabras</string>
+    <string name="hint_value">Valor</string>
+    <string name="read">Leer</string>
+    <string name="write">Escribir</string>
+    <string name="fmt_unsigned">Dec</string>
+    <string name="fmt_signed">±Dec</string>
+    <string name="fmt_hex">Hex</string>
+    <string name="fmt_binary">Bin</string>
+    <string name="no_data">Sin datos</string>
+    <string name="address_help">Direcciones: D100, W10, H5, A448, CIO0 (o solo 0). Bits: W10.05, CIO0.01, D100.15.\nValores: 123, -5, 0x1F, 0b1010. Varias palabras: 1,2,3. Bits: 1/0, on/off.</string>
+    <string name="error_address">Dirección no válida: %1$s</string>
+    <string name="error_value">Valor no válido: %1$s</string>
+    <string name="error_not_connected">No conectado</string>
+    <string name="written">Escrito en %1$s</string>
+
+    <string name="add">Añadir</string>
+    <string name="auto_refresh">Refresco automático</string>
+    <string name="monitor_help">Pulsa un bit para invertirlo o una palabra para escribir un valor.</string>
+    <string name="delete">Borrar</string>
+    <string name="write_dialog_title">Escribir %1$s</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="frame_count">%1$d tramas (la última, abajo)</string>
+    <string name="clear">Borrar</string>
+</resources>

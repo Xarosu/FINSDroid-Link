@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">FINSDroid Link</string>
+
+    <string name="tab_connection">Connection</string>
+    <string name="tab_read_write">Read/Write</string>
+    <string name="tab_monitor">Monitor</string>
+    <string name="tab_frames">Frames</string>
+
+    <!-- Connection -->
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="refresh_info">PLC info</string>
+    <string name="section_mode">Mode</string>
+    <string name="mode_simulator">Simulator</string>
+    <string name="mode_tcp" translatable="false">FINS/TCP</string>
+    <string name="mode_udp" translatable="false">FINS/UDP</string>
+    <string name="section_plc">PLC</string>
+    <string name="hint_host">PLC IP address</string>
+    <string name="hint_port">Port</string>
+    <string name="hint_plc_node">PLC node (DA1)</string>
+    <string name="hint_client_node">Local node (SA1)</string>
+    <string name="node_help_tcp">FINS/TCP: the PLC node is received in the handshake. Leave the local node empty (or 0) so the PLC assigns one.</string>
+    <string name="node_help_udp">FINS/UDP: empty = automatic. The PLC node is taken from the last number of its IP and the local node from the last number of this device\'s IP.</string>
+    <string name="section_network">Android network</string>
+    <string name="net_auto">Auto</string>
+    <string name="net_ethernet">Ethernet</string>
+    <string name="net_wifi">Wi-Fi</string>
+    <string name="network_help">Auto uses the USB-Ethernet adapter when it is connected, otherwise the default network. Choose Ethernet to force the cable even if Wi-Fi is on.</string>
+    <string name="section_timing">Timing</string>
+    <string name="hint_timeout">Timeout (ms)</string>
+    <string name="hint_poll">Monitor refresh (ms)</string>
+    <string name="simulator_help">Simulator: an in-memory PLC answers with real FINS frames. D0 counts seconds and W0.00 toggles every second, so you can try the app without hardware.</string>
+
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_failed">Connection error</string>
+    <string name="connected_summary">%1$s via %2$s · PLC node %3$d · local node %4$d</string>
+    <string name="route_simulator">simulator</string>
+    <string name="plc_mode">Mode: %1$s</string>
+    <string name="error_no_ethernet">No Ethernet network available. Connect the USB-Ethernet adapter or choose Auto.</string>
+    <string name="error_no_wifi">No Wi-Fi network available.</string>
+    <string name="error_host">Enter a valid IPv4 address</string>
+    <string name="error_port">Port 1–65535</string>
+
+    <!-- Read / write -->
+    <string name="section_read">Read</string>
+    <string name="section_write">Write</string>
+    <string name="hint_address">Address</string>
+    <string name="hint_count">Words</string>
+    <string name="hint_value">Value</string>
+    <string name="read">Read</string>
+    <string name="write">Write</string>
+    <string name="fmt_unsigned">Dec</string>
+    <string name="fmt_signed">±Dec</string>
+    <string name="fmt_hex">Hex</string>
+    <string name="fmt_binary">Bin</string>
+    <string name="no_data">No data</string>
+    <string name="address_help">Addresses: D100, W10, H5, A448, CIO0 (or just 0). Bits: W10.05, CIO0.01, D100.15.\nValues: 123, -5, 0x1F, 0b1010. Several words: 1,2,3. Bits: 1/0, on/off.</string>
+    <string name="error_address">Invalid address: %1$s</string>
+    <string name="error_value">Invalid value: %1$s</string>
+    <string name="error_not_connected">Not connected</string>
+    <string name="written">Written to %1$s</string>
+
+    <!-- Monitor -->
+    <string name="add">Add</string>
+    <string name="auto_refresh">Auto refresh</string>
+    <string name="monitor_help">Tap a bit to toggle it, or a word to write a value.</string>
+    <string name="delete">Delete</string>
+    <string name="write_dialog_title">Write %1$s</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Frames -->
+    <string name="frame_count">%1$d frames (latest at the bottom)</string>
+    <string name="clear">Clear</string>
+</resources>

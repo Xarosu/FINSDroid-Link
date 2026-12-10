@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sent">#90CAF9</color>
+    <color name="received">#A5D6A7</color>
+    <color name="status_ok">#A5D6A7</color>
+    <color name="status_error">#EF9A9A</color>
+</resources>
